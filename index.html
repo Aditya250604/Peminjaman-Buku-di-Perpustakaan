@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peminjaman Buku di Perpustakaan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📚 Peminjaman Buku di Perpustakaan</h1>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Cari data..." onkeyup="renderTable(this.value)">
+  </div>
+
+  <table id="dataTable" border="1" cellpadding="8">
+    <thead>
+      <tr id="headerRow">
+        <th>ID</th>
+        <th>Nama</th>
+        <th>Gender</th>
+        <th>Umur</th>
+        <th>Jumlah Buku</th>
+        <th>Kategori</th>
+        <th>Lama Pinjam</th>
+        <th>Member</th>
+        <th>Aktivitas</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div id="formSection">
+    <h3 id="formTitle">Tambah Data</h3>
+    <form id="bookForm">
+      <input type="hidden" id="rowIndex">
+
+      <label>Nama</label>
+      <input type="text" id="nama" required>
+
+      <label>Gender</label>
+      <input type="text" id="gender" required>
+
+      <label>Umur</label>
+      <input type="number" id="umur" required>
+
+      <label>Jumlah Buku</label>
+      <input type="number" id="jumlahBuku" required>
+
+      <label>Kategori</label>
+      <input type="text" id="kategori" required>
+
+      <label>Lama Pinjam</label>
+      <input type="number" id="lamaPinjam" required>
+
+      <label>Member</label>
+      <select id="member" required>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+
+      <label>Aktivitas</label>
+      <input type="text" id="aktivitas" required>
+
+      <button type="submit">Simpan</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
